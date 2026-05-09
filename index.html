@@ -1,0 +1,2124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nest Mart & Grocery</title>
+    <link rel="icon" href="src/assests/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="src/main.js" defer></script>
+</head>
+
+<body class="bg-white">
+
+    <!-- SKIP NAVIGATION -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- TOP BAR -->
+    <div class="hidden xl:block border-b border-gray-100 py-2 text-[13px] font-semibold text-text-gray">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <!-- Left Side -->
+            <div class="flex items-center">
+                <a href="#" class="hover:text-primary pr-3">About Us</a>
+                <span class="text-gray-300" aria-hidden="true">|</span>
+                <a href="#" class="hover:text-primary px-3">My Account</a>
+                <span class="text-gray-300" aria-hidden="true">|</span>
+                <a href="#" class="hover:text-primary px-3">Wishlist</a>
+                <span class="text-gray-300" aria-hidden="true">|</span>
+                <a href="#" class="hover:text-primary pl-3">Order Tracking</a>
+            </div>
+            <!-- Middle -->
+            <div aria-label="100% Secure delivery without contacting the courier">100% Secure delivery without
+                contacting the courier</div>
+            <!-- Right Side -->
+            <div class="flex items-center">
+                <span>Need help? Call Us:<a href="tel:+1800900" class="text-primary font-bold ml-1 hover:underline">+
+                        1800 900</a></span>
+                <span class="text-gray-300 mx-3">|</span>
+                <button
+                    class="flex items-center hover:text-primary bg-transparent border-0 cursor-pointer font-semibold text-[13px]"
+                    aria-label="Select language: English" aria-haspopup="listbox" aria-expanded="false">
+                    English <i class="fa fa-angle-down ml-1 text-[10px]" aria-hidden="true"></i>
+                </button>
+                <span class="text-gray-300 mx-3" aria-hidden="true">|</span>
+                <button
+                    class="flex items-center hover:text-primary bg-transparent border-0 cursor-pointer font-semibold text-[13px]"
+                    aria-label="Select currency: USD" aria-haspopup="listbox" aria-expanded="false">
+                    USD <i class="fa fa-angle-down ml-1 text-[10px]" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header sticky-header bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 py-3 lg:py-5 flex items-center justify-between gap-4">
+
+            <!-- Logo — always on the left -->
+            <a href="/" class="flex-shrink-0">
+                <img src="src/assests/logo.svg" alt="Nest Logo" class="w-28 sm:w-36 lg:w-44">
+            </a>
+
+            <!-- Desktop: Search Bar -->
+            <div class="hidden lg:flex flex-grow max-w-2xl items-center border-2 border-[#BCE3C9] rounded-[5px] h-[50px] relative"
+                role="search">
+                <button
+                    class="px-4 text-[14px] font-bold text-heading border-r border-gray-200 flex items-center gap-2 min-w-[140px] h-full bg-transparent cursor-pointer"
+                    aria-haspopup="listbox" aria-expanded="false" aria-controls="category-listbox"
+                    aria-label="Filter search by category: All Categories">
+                    All Categories <i class="fa fa-angle-down text-[10px] text-text-gray" aria-hidden="true"></i>
+                </button>
+                <form action="#" role="search" class="flex flex-grow items-center h-full" aria-label="Product search">
+                    <label for="header-search" class="sr-only">Search for products</label>
+                    <input type="text" id="header-search" name="q" placeholder="Search for items..."
+                        class="flex-grow h-full px-4 outline-none text-[14px] text-heading" autocomplete="off">
+                    <button type="submit" class="px-5 text-text-gray text-xl h-full" aria-label="Submit product search">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Desktop: Full Action Icons -->
+            <div class="hidden lg:flex items-center gap-6">
+                <button
+                    class="hidden xl:flex items-center gap-2 px-4 py-2 border border-gray-100 shadow-sm rounded-[5px] text-primary text-[14px] font-bold bg-transparent cursor-pointer"
+                    aria-label="Select your location" aria-haspopup="listbox" aria-expanded="false">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <span>Your Location</span>
+                    <i class="fa fa-angle-down text-[10px] text-text-gray" aria-hidden="true"></i>
+                </button>
+                <div class="flex items-center gap-5">
+                    <button
+                        class="flex items-center gap-2 group relative bg-transparent border-0 cursor-pointer text-heading hover:text-primary transition-colors"
+                        aria-label="Compare items, 3 items in list">
+                        <div class="relative">
+                            <i class="fa-solid fa-arrows-rotate text-2xl" aria-hidden="true"></i>
+                            <span aria-hidden="true"
+                                class="absolute -top-2 -right-2 bg-primary text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">3</span>
+                        </div>
+                        <span class="text-[16px]">Compare</span>
+                    </button>
+                    <button
+                        class="flex items-center gap-2 group relative bg-transparent border-0 cursor-pointer text-heading hover:text-primary transition-colors"
+                        aria-label="Wishlist, 6 saved items">
+                        <div class="relative">
+                            <i class="fa-regular fa-heart text-2xl" aria-hidden="true"></i>
+                            <span aria-hidden="true"
+                                class="absolute -top-2 -right-2 bg-primary text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">6</span>
+                        </div>
+                        <span class="text-[16px]">Wishlist</span>
+                    </button>
+                    <button
+                        class="flex items-center gap-2 group relative bg-transparent border-0 cursor-pointer text-heading hover:text-primary transition-colors"
+                        aria-label="Shopping cart, 2 items">
+                        <div class="relative">
+                            <i class="fa-solid fa-cart-shopping text-2xl" aria-hidden="true"></i>
+                            <span aria-hidden="true"
+                                class="absolute -top-2 -right-2 bg-primary text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">2</span>
+                        </div>
+                        <span class="text-[16px]">Cart</span>
+                    </button>
+                    <button
+                        class="flex items-center gap-2 group bg-transparent border-0 cursor-pointer text-heading hover:text-primary transition-colors"
+                        aria-label="My account">
+                        <i class="fa-regular fa-user text-2xl" aria-hidden="true"></i>
+                        <span class="text-[16px]">Account</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile: Cart + User Profile toggle (right) -->
+            <div class="flex lg:hidden items-center gap-3">
+                <button class="relative bg-transparent border-0 text-heading hover:text-primary transition-colors"
+                    aria-label="Shopping cart, 2 items">
+                    <i class="fa-solid fa-cart-shopping text-[22px]" aria-hidden="true"></i>
+                    <span aria-hidden="true"
+                        class="absolute -top-2 -right-2 bg-primary text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center font-bold">2</span>
+                </button>
+                <!-- User Profile Toggle — opens slide panel -->
+                <button id="mobile-user-toggle"
+                    class="relative bg-transparent border-0 text-heading hover:text-primary transition-colors"
+                    aria-label="Open user account menu" aria-expanded="false" aria-controls="mobile-user-panel">
+                    <i class="fa-regular fa-user text-[22px]" aria-hidden="true"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- SECONDARY NAVIGATION BAR -->
+    <nav class="border-b border-gray-100 bg-white" aria-label="Main Navigation">
+        <div class="container mx-auto px-4 flex items-center justify-between min-h-[52px]">
+
+            <!-- Browse All Categories -->
+            <div class="flex items-center gap-2">
+                <button
+                    class="flex items-center gap-2 bg-primary text-white px-3 py-2 lg:px-3 lg:py-2 rounded-md font-bold text-[13px] lg:text-[16px] hover:bg-[#29A56C] transition-colors my-1 lg:my-0 flex-shrink-0"
+                    aria-haspopup="true" aria-expanded="false" aria-controls="category-dropdown"
+                    id="browse-categories-btn">
+                    <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
+                    <span class="hidden sm:inline">Browse All Categories</span>
+                    <span class="sm:hidden">Browse All Categories</span>
+                    <i class="fa fa-angle-down text-[11px] ml-1" aria-hidden="true"></i>
+                </button>
+
+                <!-- Desktop: Navigation Links (center) -->
+                <ul class="hidden xl:flex items-center gap-7 text-[16px] font-bold text-heading ml-10" role="list">
+                    <li>
+                        <a href="#" class="flex items-center gap-1 hover:text-primary">
+                            <i class="fa-solid fa-fire-flame-curved text-primary mr-1" aria-hidden="true"></i>
+                            Deals
+                        </a>
+                    </li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 text-primary" aria-current="page">
+                            Home <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li><a href="#" class="hover:text-primary">About</a></li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 hover:text-primary" aria-haspopup="true">
+                            Shop <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 hover:text-primary" aria-haspopup="true">
+                            Vendors <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 hover:text-primary" aria-haspopup="true">
+                            Mega menu <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 hover:text-primary" aria-haspopup="true">
+                            Blog <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="relative group">
+                        <a href="#" class="flex items-center gap-1 hover:text-primary" aria-haspopup="true">
+                            Pages <i class="fa fa-angle-down text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li><a href="#" class="hover:text-primary">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Desktop: Support Hotline (right) -->
+            <div class="hidden xl:flex items-center gap-3 py-3">
+                <i class="fa-solid fa-headset text-[32px] text-heading" aria-hidden="true"></i>
+                <div class="flex flex-col">
+                    <a href="tel:1900888" class="text-primary text-[24px] font-bold leading-none hover:underline"
+                        aria-label="Call support: 1900 - 888">1900 - 888</a>
+                    <span class="text-text-gray text-[12px] tracking-wide">24/7 Support Center</span>
+                </div>
+            </div>
+
+            <!-- Mobile: Hamburger → opens nav panel (right) -->
+            <button id="mobile-nav-toggle"
+                class="xl:hidden flex items-center gap-1.5 bg-transparent border-0 text-heading hover:text-primary transition-colors py-3"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-panel">
+                <i class="fa fa-bars text-xl" aria-hidden="true"></i>
+            </button>
+
+        </div>
+    </nav>
+
+    <main id="main-content" class="container mx-auto px-4" tabindex="-1">
+
+        <!-- LAYOUT GRID -->
+        <div class="flex flex-col xl:flex-row gap-8 mt-12">
+
+            <!-- SIDEBAR -->
+            <aside class="hidden xl:block w-1/5 space-y-8">
+                <div
+                    class="bg-white border border-gray-100 rounded-[20px] p-8 shadow-[0_10px_20px_rgba(0,0,0,0.03)] max-w-[380px]">
+                    <div class="relative mb-8">
+                        <h3 class="section-title text-[24px] font-bold text-heading">Category</h3>
+                    </div>
+
+                    <ul class="space-y-4" role="list">
+                        <li>
+                            <a href="#"
+                                class="flex items-center justify-between p-3 border border-gray-100 rounded-[10px] hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all group"
+                                aria-label="Milks &amp; Dairies — 3 products">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 flex items-center justify-center">
+                                        <img src="src/assests/Category/category (1).svg" alt="" aria-hidden="true"
+                                            class="w-8 h-8">
+                                    </div>
+                                    <span
+                                        class="text-heading font-bold text-[16px] group-hover:text-primary transition-colors">Milks
+                                        &amp; Dairies</span>
+                                </div>
+                                <span aria-hidden="true"
+                                    class="bg-[#def9ec] text-heading text-[12px] font-bold w-6 h-6 flex items-center justify-center rounded-full">3</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#"
+                                class="flex items-center justify-between p-3 border border-gray-100 rounded-[10px] hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all group"
+                                aria-label="Clothing — 4 products">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 flex items-center justify-center">
+                                        <img src="src/assests/Category/category (2).svg" alt="" aria-hidden="true"
+                                            class="w-8 h-8">
+                                    </div>
+                                    <span
+                                        class="text-heading font-bold text-[16px] group-hover:text-primary transition-colors">Clothing</span>
+                                </div>
+                                <span aria-hidden="true"
+                                    class="bg-[#def9ec] text-heading text-[12px] font-bold w-6 h-6 flex items-center justify-center rounded-full">4</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#"
+                                class="flex items-center justify-between p-3 border border-gray-100 rounded-[10px] hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all group"
+                                aria-label="Pet Foods — 5 products">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 flex items-center justify-center">
+                                        <img src="src/assests/Category/category (3).svg" alt="" aria-hidden="true"
+                                            class="w-8 h-8">
+                                    </div>
+                                    <span
+                                        class="text-heading font-bold text-[16px] group-hover:text-primary transition-colors">Pet
+                                        Foods</span>
+                                </div>
+                                <span aria-hidden="true"
+                                    class="bg-[#def9ec] text-heading text-[12px] font-bold w-6 h-6 flex items-center justify-center rounded-full">5</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#"
+                                class="flex items-center justify-between p-3 border border-gray-100 rounded-[10px] hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all group"
+                                aria-label="Baking material — 8 products">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 flex items-center justify-center">
+                                        <img src="src/assests/Category/category (4).svg" alt="" aria-hidden="true"
+                                            class="w-8 h-8">
+                                    </div>
+                                    <span
+                                        class="text-heading font-bold text-[16px] group-hover:text-primary transition-colors">Baking
+                                        material</span>
+                                </div>
+                                <span aria-hidden="true"
+                                    class="bg-[#def9ec] text-heading text-[12px] font-bold w-6 h-6 flex items-center justify-center rounded-full">8</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#"
+                                class="flex items-center justify-between p-3 border border-gray-100 rounded-[10px] hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all group"
+                                aria-label="Fresh Fruit — 10 products">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 flex items-center justify-center">
+                                        <img src="src/assests/Category/category (5).svg" alt="" aria-hidden="true"
+                                            class="w-8 h-8">
+                                    </div>
+                                    <span
+                                        class="text-heading font-bold text-[16px] group-hover:text-primary transition-colors">Fresh
+                                        Fruit</span>
+                                </div>
+                                <span aria-hidden="true"
+                                    class="bg-[#def9ec] text-heading text-[12px] font-bold w-6 h-6 flex items-center justify-center rounded-full">10</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-white border border-gray-100 rounded-[20px] p-8 shadow-[0_10px_20px_rgba(0,0,0,0.03)] max-w-[380px] relative overflow-hidden">
+                    <div class="relative mb-8">
+                        <h3 class="section-title text-[24px] font-bold text-heading">Fill by price</h3>
+                    </div>
+
+                    <div class="mb-8">
+                        <div class="price-slider-wrap" role="group" aria-label="Price range filter">
+                            <!-- Base track -->
+                            <div class="price-slider-track">
+                                <div class="price-slider-fill" id="price-slider-fill"></div>
+                            </div>
+                            <!-- Min thumb -->
+                            <label for="price-min" class="sr-only">Minimum price</label>
+                            <input type="range" id="price-min" class="price-slider-input" min="0" max="1000" value="500"
+                                step="10" aria-label="Minimum price" aria-valuemin="0" aria-valuemax="1000"
+                                aria-valuenow="500">
+                            <!-- Max thumb -->
+                            <label for="price-max" class="sr-only">Maximum price</label>
+                            <input type="range" id="price-max" class="price-slider-input" min="0" max="1000"
+                                value="1000" step="10" aria-label="Maximum price" aria-valuemin="0" aria-valuemax="1000"
+                                aria-valuenow="1000">
+                        </div>
+                        <div class="flex justify-between items-center mt-5 text-[14px]">
+                            <span class="text-gray-500">From: <strong id="price-min-display"
+                                    class="text-primary">$500</strong></span>
+                            <span class="text-gray-500">To: <strong id="price-max-display"
+                                    class="text-primary">$1,000</strong></span>
+                        </div>
+                    </div>
+
+                    <fieldset class="mb-6 border-0 p-0 m-0">
+                        <legend class="text-[16px] font-bold text-heading mb-4">Color</legend>
+                        <div class="space-y-2">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">Red <span
+                                        class="sr-only">(56 items)</span><span aria-hidden="true">(56)</span></span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">Green <span
+                                        class="sr-only">(78 items)</span><span aria-hidden="true">(78)</span></span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">Blue <span
+                                        class="sr-only">(54 items)</span><span aria-hidden="true">(54)</span></span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-8 border-0 p-0 m-0">
+                        <legend class="text-[16px] font-bold text-heading mb-4">Item Condition</legend>
+                        <div class="space-y-2">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">New <span
+                                        class="sr-only">(1506 items)</span><span aria-hidden="true">(1506)</span></span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">Refurbished
+                                    <span class="sr-only">(27 items)</span><span aria-hidden="true">(27)</span></span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" class="w-4 h-4 border-gray-300 rounded accent-[#3BB77E]">
+                                <span class="text-[14px] text-gray-600 font-medium group-hover:text-primary">Used <span
+                                        class="sr-only">(45 items)</span><span aria-hidden="true">(45)</span></span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="flex items-end justify-between relative z-10">
+                        <button
+                            class="bg-primary hover:bg-[#FDC040] text-white font-bold py-3 px-6 rounded-[5px] flex items-center gap-2 transition-all duration-300">
+                            <i class="fa-solid fa-filter text-[12px]" aria-hidden="true"></i>
+                            Filter
+                        </button>
+
+                        <img src="src/assests/veg-img.png" alt="Cabbage" class="w-32 h-auto -mb-10 -mr-10">
+                    </div>
+                </div>
+                <div
+                    class="bg-white border border-gray-100 rounded-[20px] p-8 shadow-[0_10px_20px_rgba(0,0,0,0.03)] max-w-[380px]">
+                    <div class="relative mb-8">
+                        <h3 class="section-title text-[24px] font-bold text-heading">New products</h3>
+                    </div>
+
+                    <div class="space-y-6">
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (3).png" alt="Chen Cardigan"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-grow">
+                                <h4
+                                    class="text-primary font-bold text-[16px] leading-tight mb-1 group-hover:text-[#FDC040] transition-colors">
+                                    Chen Cardigan
+                                </h4>
+                                <p class="text-text-gray text-[14px] mb-1 font-bold">$99.50</p>
+                                <div class="flex text-[#FDC040] text-[10px]" aria-hidden="true">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star text-gray-300"></i>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            </div>
+                        </a>
+
+                        <div class="border-t border-dashed border-gray-200" role="separator"></div>
+
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (4).png" alt="Chen Sweater"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-grow">
+                                <h4
+                                    class="text-primary font-bold text-[16px] leading-tight mb-1 group-hover:text-[#FDC040] transition-colors">
+                                    Chen Sweater
+                                </h4>
+                                <p class="text-text-gray text-[14px] mb-1 font-bold">$89.50</p>
+                                <div class="flex text-[#FDC040] text-[10px]" aria-hidden="true">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="sr-only">Rating: 5 out of 5 stars</span>
+                            </div>
+                        </a>
+
+                        <div class="border-t border-dashed border-gray-200" role="separator"></div>
+
+                        <a href="#" class="flex items-center gap-4 group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (5).png" alt="Colorful Jacket"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-grow">
+                                <h4
+                                    class="text-primary font-bold text-[16px] leading-tight mb-1 group-hover:text-[#FDC040] transition-colors">
+                                    Colorful Jacket
+                                </h4>
+                                <p class="text-text-gray text-[14px] mb-1 font-bold">$25</p>
+                                <div class="flex text-[#FDC040] text-[10px]" aria-hidden="true">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star text-gray-300"></i>
+                                    <i class="fa-regular fa-star text-gray-300"></i>
+                                </div>
+                                <span class="sr-only">Rating: 3 out of 5 stars</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+
+            </aside>
+
+            <!-- PRODUCTS SECTION -->
+            <div class="w-full xl:w-4/5">
+
+                <!-- HERO SECTION -->
+                <section
+                    class="relative mb-12 overflow-hidden rounded-[30px] bg-[#f8f9fa] min-h-[450px] md:min-h-[530px] flex items-center"
+                    aria-label="Hero banner — Don't miss amazing grocery deals">
+                    <div class="absolute inset-0 z-0" aria-hidden="true">
+                        <img src="src/assests/heroBg.png" alt="" class="h-full w-full object-cover object-right">
+                    </div>
+
+                    <div class="relative z-10 w-full px-8 py-12 md:px-20 md:py-20 lg:px-24">
+                        <div class="max-w-2xl">
+                            <h1 class="text-[clamp(28px,6vw,70px)] font-bold leading-[1.1] text-heading">
+                                Don't miss amazing <br class="hidden md:block"> grocery deals
+                            </h1>
+                            <p class="mb-10 mt-6 text-[18px] font-semibold text-text-gray md:text-[24px]">
+                                Sign up for the daily newsletter
+                            </p>
+
+                            <form class="relative max-w-[450px]" aria-label="Subscribe to newsletter">
+                                <div class="flex items-center bg-white rounded-full shadow-sm">
+                                    <div class="pl-6 text-text-gray" aria-hidden="true">
+                                        <i class="fa-regular fa-paper-plane"></i>
+                                    </div>
+                                    <label for="newsletter-email" class="sr-only">Your email address</label>
+                                    <input type="email" id="newsletter-email" name="email"
+                                        placeholder="Your email address"
+                                        class="w-full px-4 py-3 outline-none text-sm text-heading" autocomplete="email">
+                                    <button type="submit"
+                                        class="bg-primary text-white px-8 py-3 rounded-full font-bold transition-all whitespace-nowrap">
+                                        Subscribe
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Slider Pagination -->
+                    <div class="absolute bottom-8 left-1/2 flex -translate-x-1/2 gap-2" role="group"
+                        aria-label="Slide navigation">
+                        <button class="h-3 w-3 rounded-full bg-primary" aria-label="Go to slide 1"
+                            aria-current="true"></button>
+                        <button class="h-3 w-3 rounded-full border border-[#3BB77E] bg-transparent"
+                            aria-label="Go to slide 2"></button>
+                    </div>
+                </section>
+
+
+                <section class="py-3" aria-labelledby="popular-products-heading">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
+                        <h2 id="popular-products-heading" class="text-[32px] font-bold text-heading">
+                            Popular Products</h2>
+                        <ul class="hidden lg:flex flex-wrap gap-4 text-sm font-semibold text-heading" role="tablist"
+                            aria-label="Filter products by category">
+                            <li role="presentation"><a href="#" class="text-primary" role="tab"
+                                    aria-selected="true">All</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Milks &amp; Dairies</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Coffees &amp; Teas</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Pet Foods</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Meats</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Vegetables</a></li>
+                            <li role="presentation"><a href="#" class="hover:text-primary transition" role="tab"
+                                    aria-selected="false">Fruits</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+
+                        <!-- Card 1 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="Hot deal"
+                                class="absolute top-0 left-0 bg-[#fd6282] text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">Hot</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (1).png" alt="Seeds of Change Organic Quinoa"
+                                    class="w-full h-auto transform group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Snack</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Seeds of
+                                Change Organic Quinoa</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center mt-auto">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$28.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $32.80">$32.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Seeds of Change Organic Quinoa to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="On sale"
+                                class="absolute top-0 left-0 bg-[#67bcee] text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">Sale</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (2).png"
+                                    alt="All Natural Italian-Style Chicken Meatballs" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Hodo Foods</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">All
+                                Natural Italian-Style Chicken Meatballs</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star-half-alt"></i>
+                                <span class="text-text-gray ml-1">(3.5)</span>
+                            </div>
+                            <span class="sr-only">Rating: 3.5 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">Stouffer</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$52.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $55.80">$55.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add All Natural Italian-Style Chicken Meatballs to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="New product"
+                                class="absolute top-0 left-0 bg-primary text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">New</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (3).png"
+                                    alt="Angie's Boomchickapop Sweet &amp; Salty" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Snack</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Angie's
+                                Boomchickapop Sweet &amp; Salty</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">StarKist</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$48.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $52.80">$52.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Angie's Boomchickapop Sweet &amp; Salty to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 4 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (4).png"
+                                    alt="Foster Farms Takeout Crispy Classic" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Vegetables</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Foster
+                                Farms Takeout Crispy Classic</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$17.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $19.80">$19.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Foster Farms Takeout Crispy Classic to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 5 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="14% discount"
+                                class="absolute top-0 left-0 bg-[#f59758] text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">-14%</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (5).png"
+                                    alt="Blue Diamond Almonds Lightly Salted" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Pet Foods</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Blue
+                                Diamond Almonds Lightly</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$23.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $25.80">$25.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Blue Diamond Almonds Lightly to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 6 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (6).png"
+                                    alt="Chobani Complete Vanilla Greek Yogurt" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Hodo Foods</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Chobani
+                                Complete Vanilla Greek</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$54.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $55.80">$55.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Chobani Complete Vanilla Greek to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 7 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (7).png"
+                                    alt="Canada Dry Ginger Ale 2 L Bottle" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Meats</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Canada Dry
+                                Ginger Ale - 2 L Bottle</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$32.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Canada Dry Ginger Ale 2 L Bottle to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 8 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="On sale"
+                                class="absolute top-0 left-0 bg-[#67bcee] text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">Sale</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (8).png"
+                                    alt="Encore Seafoods Stuffed Alaskan Salmon" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Snack</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Encore
+                                Seafoods Stuffed Alaskan</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">NestFood</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$35.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $37.80">$37.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Encore Seafoods Stuffed Alaskan to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 9 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <span aria-label="Hot deal"
+                                class="absolute top-0 left-0 bg-[#fd6282] text-white text-[10px] px-4 py-1.5 rounded-tl-2xl rounded-br-2xl z-10">Hot</span>
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (9).png"
+                                    alt="Gorton's Beer Battered Fish Fillets" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Coffees</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">Gorton's
+                                Beer Battered Fish Fillets</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i>
+                                <span class="text-text-gray ml-1">(4.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 4 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">Old El Paso</span>
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$23.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $25.80">$25.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Gorton's Beer Battered Fish Fillets to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Card 10 -->
+                        <article
+                            class="relative border border-gray-100 rounded-2xl p-3 md:p-5 hover:shadow-lg transition-shadow bg-white group">
+                            <div class="overflow-hidden mb-4">
+                                <img src="src/assests/Popular Products/Product (10).png"
+                                    alt="Haagen-Dazs Caramel Cone Ice Cream" class="w-full h-auto">
+                            </div>
+                            <p class="text-[11px] text-text-gray mb-1">Cream</p>
+                            <h4 class="text-sm md:text-base font-bold text-heading h-12 overflow-hidden mb-2">
+                                Haagen-Dazs Caramel Cone Ice Cream</h4>
+                            <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star text-gray-200"></i><i class="fa fa-star text-gray-200"></i>
+                                <span class="text-text-gray ml-1">(2.0)</span>
+                            </div>
+                            <span class="sr-only">Rating: 2 out of 5 stars</span>
+                            <p class="text-[12px] text-text-gray mb-3">By <span class="text-primary">Tyson</span></p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-1">
+                                    <span class="text-primary font-bold text-lg">$22.85</span>
+                                    <span class="text-text-gray line-through text-xs"
+                                        aria-label="Was $24.80">$24.8</span>
+                                </div>
+                                <button class="btn-cart flex items-center gap-1"
+                                    aria-label="Add Haagen-Dazs Caramel Cone Ice Cream to cart">
+                                    <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span
+                                        class="hidden sm:inline">Add</span>
+                                </button>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <section class="py-3" aria-labelledby="deals-heading">
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 id="deals-heading" class="text-[32px] font-bold text-heading">Deals Of The Day
+                        </h2>
+                        <a href="#" class="text-text-gray hover:text-primary text-sm flex items-center gap-1">
+                            All Deals <i class="fa fa-chevron-right text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <!-- Responsive grid-->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 pb-4">
+
+                        <!-- Card 1 -->
+                        <article class="group">
+                            <div class="relative h-[200px] sm:h-[230px] rounded-3xl overflow-hidden shadow-sm"
+                                style="background: url('src/assests/deal/banner-5.png.png') center/cover no-repeat;"
+                                role="img" aria-label="Seeds of Change Organic Quinoa deal banner">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                                <div class="countdown-timer absolute inset-0 flex items-center justify-center"
+                                    data-date="2026-12-31 23:59:59" role="timer" aria-label="Deal ends in: loading..."
+                                    aria-live="off">
+                                    <div class="flex gap-1.5 sm:gap-2 px-2 w-full justify-center">
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg days leading-tight">000</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Days</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg hours leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Hours</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg mins leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Mins</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg secs leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Sec</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Content card -->
+                            <div
+                                class="relative -mt-16 mx-3 bg-white p-4 sm:p-5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.10)] z-10 border border-gray-50">
+                                <h4 class="text-[15px] font-bold text-heading mb-2 leading-snug">Seeds of Change Organic
+                                    Quinoa, Brown</h4>
+                                <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i>
+                                    <span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <p class="text-[12px] text-text-gray mb-3">By <span
+                                        class="text-primary font-semibold">NestFood</span></p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-primary font-bold text-lg">$32.85</span>
+                                        <span class="text-text-gray line-through text-xs"
+                                            aria-label="Was $33.80">$33.8</span>
+                                    </div>
+                                    <button class="btn-cart flex items-center gap-1 text-sm"
+                                        aria-label="Add Seeds of Change Organic Quinoa to cart">
+                                        <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article class="group">
+                            <div class="relative h-[200px] sm:h-[230px] rounded-3xl overflow-hidden shadow-sm"
+                                style="background: url('src/assests/deal/banner-6.png.png') center/cover no-repeat;"
+                                role="img" aria-label="Perdue Simply Smart Organics deal banner">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                                <div class="countdown-timer absolute inset-0 flex items-center justify-center"
+                                    data-date="2026-11-20 00:00:00" role="timer" aria-label="Deal ends in: loading..."
+                                    aria-live="off">
+                                    <div class="flex gap-1.5 sm:gap-2 px-2 w-full justify-center">
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg days leading-tight">000</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Days</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg hours leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Hours</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg mins leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Mins</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg secs leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Sec</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="relative -mt-16 mx-3 bg-white p-4 sm:p-5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.10)] z-10 border border-gray-50">
+                                <h4 class="text-[15px] font-bold text-heading mb-2 leading-snug">Perdue Simply Smart
+                                    Organics Gluten</h4>
+                                <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i>
+                                    <span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <p class="text-[12px] text-text-gray mb-3">By <span
+                                        class="text-primary font-semibold">Old El Paso</span></p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-primary font-bold text-lg">$24.85</span>
+                                        <span class="text-text-gray line-through text-xs"
+                                            aria-label="Was $26.80">$26.8</span>
+                                    </div>
+                                    <button class="btn-cart flex items-center gap-1 text-sm"
+                                        aria-label="Add Perdue Simply Smart Organics to cart">
+                                        <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article class="group">
+                            <div class="relative h-[200px] sm:h-[230px] rounded-3xl overflow-hidden shadow-sm"
+                                style="background: url('src/assests/deal/banner-7.png.png') center/cover no-repeat;"
+                                role="img" aria-label="Signature Wood-Fired Mushroom deal banner">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                                <div class="countdown-timer absolute inset-0 flex items-center justify-center"
+                                    data-date="2027-01-15 12:00:00" role="timer" aria-label="Deal ends in: loading..."
+                                    aria-live="off">
+                                    <div class="flex gap-1.5 sm:gap-2 px-2 w-full justify-center">
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg days leading-tight">000</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Days</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg hours leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Hours</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg mins leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Mins</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg secs leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Sec</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="relative -mt-16 mx-3 bg-white p-4 sm:p-5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.10)] z-10 border border-gray-50">
+                                <h4 class="text-[15px] font-bold text-heading mb-2 leading-snug">Signature Wood-Fired
+                                    Mushroom</h4>
+                                <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i>
+                                    <span class="text-text-gray ml-1">(3.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 3 out of 5 stars</span>
+                                <p class="text-[12px] text-text-gray mb-3">By <span
+                                        class="text-primary font-semibold">Progresso</span></p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-primary font-bold text-lg">$12.85</span>
+                                        <span class="text-text-gray line-through text-xs"
+                                            aria-label="Was $13.80">$13.8</span>
+                                    </div>
+                                    <button class="btn-cart flex items-center gap-1 text-sm"
+                                        aria-label="Add Signature Wood-Fired Mushroom to cart">
+                                        <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 4 -->
+                        <article class="group">
+                            <div class="relative h-[200px] sm:h-[230px] rounded-3xl overflow-hidden shadow-sm"
+                                style="background: url('src/assests/deal/banner-8.png.png') center/cover no-repeat;"
+                                role="img" aria-label="Simply Lemonade with Raspberry deal banner">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                                <div class="countdown-timer absolute inset-0 flex items-center justify-center"
+                                    data-date="2026-10-10 10:10:10" role="timer" aria-label="Deal ends in: loading..."
+                                    aria-live="off">
+                                    <div class="flex gap-1.5 sm:gap-2 px-2 w-full justify-center">
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg days leading-tight">000</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Days</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg hours leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Hours</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg mins leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Mins</span>
+                                        </div>
+                                        <div
+                                            class="bg-white rounded-sm p-1.5 sm:p-2 min-w-[50px] sm:min-w-[55px] text-center shadow">
+                                            <span
+                                                class="block text-primary font-bold text-base sm:text-lg secs leading-tight">00</span>
+                                            <span class="text-[9px] sm:text-[10px] text-text-gray"
+                                                aria-hidden="true">Sec</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="relative -mt-16 mx-3 bg-white p-4 sm:p-5 rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.10)] z-10 border border-gray-50">
+                                <h4 class="text-[15px] font-bold text-heading mb-2 leading-snug">Simply Lemonade with
+                                    Raspberry Juice</h4>
+                                <div class="flex items-center text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i>
+                                    <span class="text-text-gray ml-1">(3.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 3 out of 5 stars</span>
+                                <p class="text-[12px] text-text-gray mb-3">By <span
+                                        class="text-primary font-semibold">Yoplait</span></p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-primary font-bold text-lg">$15.85</span>
+                                        <span class="text-text-gray line-through text-xs"
+                                            aria-label="Was $16.80">$16.8</span>
+                                    </div>
+                                    <button class="btn-cart flex items-center gap-1 text-sm"
+                                        aria-label="Add Simply Lemonade with Raspberry Juice to cart">
+                                        <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+                <!-- PROMOTIONAL BANNERS -->
+                <section class="py-3" aria-label="Promotional offers">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                        <!-- Banner 1 -->
+                        <div class="relative overflow-hidden rounded-2xl min-h-[150px] flex items-center"
+                            style="background-color: #FFF3E0;">
+                            <img src="src/assests/Banner/banner-1.png.png" alt=""
+                                class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
+                                aria-hidden="true">
+                            <div class="absolute inset-0 bg-gradient-to-r from-[#FFF3E0] via-[#FFF3E0]/80 to-transparent"
+                                aria-hidden="true"></div>
+                            <div class="relative z-10 px-8 py-8 max-w-[80%]">
+                                <h3 class="text-[20px] sm:text-[22px] font-bold text-heading leading-snug mb-5">
+                                    Everyday Fresh &amp; Clean with Our Products
+                                </h3>
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 bg-primary text-white font-bold py-2.5 px-4 rounded-md transition-colors text-[14px]">
+                                    Shop Now
+                                    <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Banner 2  -->
+                        <div class="relative overflow-hidden rounded-2xl min-h-[190px] flex items-center"
+                            style="background-color: #FDE8F0;">
+                            <img src="src/assests/Banner/banner-2.png.png" alt=""
+                                class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
+                                aria-hidden="true">
+                            <div class="absolute inset-0 bg-gradient-to-r from-[#FDE8F0] via-[#FDE8F0]/80 to-transparent"
+                                aria-hidden="true"></div>
+                            <div class="relative z-10 px-8 py-8 max-w-[80%]">
+                                <h3 class="text-[20px] sm:text-[22px] font-bold text-heading leading-snug mb-5">
+                                    Make your Breakfast Healthy and Easy
+                                </h3>
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 bg-primary text-white font-bold py-2.5 px-4 rounded-md transition-colors text-[14px]">
+                                    Shop Now
+                                    <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Banner 3 -->
+                        <div class="relative overflow-hidden rounded-2xl min-h-[190px] flex items-center"
+                            style="background-color: #E8EEF8;">
+                            <img src="src/assests/Banner/banner-3.png.png" alt=""
+                                class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none"
+                                aria-hidden="true">
+                            <div class="absolute inset-0" aria-hidden="true"></div>
+                            <div class="relative z-10 px-8 py-8 max-w-[80%]">
+                                <h3 class="text-[20px] sm:text-[22px] font-bold text-heading leading-snug mb-5">
+                                    The best Organic Products Online
+                                </h3>
+                                <a href="#"
+                                    class="inline-flex items-center gap-2 bg-primary text-white font-bold py-2.5 px-4 rounded-md transition-colors text-[14px]">
+                                    Shop Now
+                                    <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </div>
+
+
+
+        <!-- SHOP BY CATEGORIES -->
+        <section class="py-8" aria-labelledby="shop-by-categories-heading">
+            <div class="flex items-center justify-between mb-10">
+                <div class="flex items-end gap-8">
+                    <h2 id="shop-by-categories-heading" class="text-[32px] font-bold text-heading">Shop by
+                        Categories</h2>
+                    <a href="#"
+                        class="hidden md:block text-text-gray  text-sm mb-2 hover:text-primary transition-colors">
+                        All Categories <i class="fa-solid fa-chevron-right text-[10px] ml-1" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="hidden md:flex gap-2" role="group" aria-label="Category navigation">
+                    <button
+                        class="w-8 h-8 rounded-full bg-[#F2F3F4] flex items-center justify-center text-text-gray hover:bg-primary hover:text-white transition-all"
+                        aria-label="Previous categories">
+                        <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+                    </button>
+                    <button
+                        class="w-8 h-8 rounded-full bg-[#F2F3F4] flex items-center justify-center text-text-gray hover:bg-primary hover:text-white transition-all"
+                        aria-label="Next categories">
+                        <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (1).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Milks and
+                        Dairies</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (2).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Wines
+                        &amp; Alcohol</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (3).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Clothing
+                        &amp; Beauty</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (4).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Pet Foods
+                        &amp; Toy</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (5).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Packaged
+                        fast food</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (6).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Baking
+                        material</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (7).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">
+                        Vegetables &amp; tubers</h4>
+                </a>
+
+                <a href="#"
+                    class="group bg-[#F4F6FA] border border-transparent rounded-[15px] p-6 text-center hover:border-[#BCE3C9] hover:shadow-[5px_5px_15px_rgba(0,0,0,0.05)] transition-all">
+                    <div class="mb-4">
+                        <img src="src/assests/Category/category (8).svg" class="w-20 mx-auto" alt="">
+                    </div>
+                    <h4 class="text-heading font-bold text-[14px] group-hover:text-primary">Fresh
+                        Seafood</h4>
+                </a>
+            </div>
+        </section>
+
+        <!-- TOP SELLING  -->
+        <section class="py-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+            aria-label="Featured product collections">
+
+            <!-- Top Selling Column -->
+            <div>
+                <h3 class="section-title text-[24px] font-bold text-heading mb-8">Top Selling</h3>
+                <ul class="space-y-6" role="list">
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (1).png"
+                                    alt="Nestle Original Coffee-Mate Coffee Creamer" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Nestle Original Coffee-Mate Coffee Creamer</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (2).png"
+                                    alt="Nestle Original Coffee-Mate Coffee Creamer Hazelnut"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Nestle Original Coffee-Mate Coffee Creamer</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (3).png"
+                                    alt="Nestle Coffee-Mate Creamer French Vanilla" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Nestle Original Coffee-Mate Coffee Creamer</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                </ul>
+            </div>
+
+            <!-- Trending Products Column -->
+            <div>
+                <h3 class="section-title text-[24px] font-bold text-heading mb-8">Trending Products</h3>
+                <ul class="space-y-6" role="list">
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (4).png"
+                                    alt="Organic Cage-Free Grade A Large Brown Eggs" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Organic Cage-Free Grade A Large Brown Eggs</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (5).png"
+                                    alt="Seeds of Change Organic Quinoa Brown and Red Rice"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Seeds of Change Organic Quinoa, Brown, &amp; Red Rice</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (6).png"
+                                    alt="Naturally Flavored Cinnamon Vanilla Light Roast Coffee"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Naturally Flavored Cinnamon Vanilla Light Roast Coffee</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                </ul>
+            </div>
+
+            <!-- Recently Added Column -->
+            <div>
+                <h3 class="section-title text-[24px] font-bold text-heading mb-8">Recently Added</h3>
+                <ul class="space-y-6" role="list">
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (7).png"
+                                    alt="Pepperidge Farm Farmhouse Hearty White Bread"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Pepperidge Farm Farmhouse Hearty White Bread</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (8).png" alt="Organic Frozen Triple Berry Blend"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Organic Frozen Triple Berry Blend</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (9).png" alt="Oroweat Country Buttermilk Bread"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Oroweat Country Buttermilk Bread</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                </ul>
+            </div>
+
+            <!-- Top Rated Column -->
+            <div>
+                <h3 class="section-title text-[24px] font-bold text-heading mb-8">Top Rated</h3>
+                <ul class="space-y-6" role="list">
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (10).png"
+                                    alt="Foster Farms Takeout Crispy Classic Buffalo Wings"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Foster Farms Takeout Crispy Classic Buffalo Wings</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (11).png"
+                                    alt="Angie’s Boomchickapop Sweet and Salty Kettle Corn"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    Angie’s Boomchickapop Sweet &amp; Salty Kettle Corn</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                    <li><a href="#" class="flex gap-4 items-center group">
+                            <div class="w-20 h-20 bg-[#F4F6FA] rounded-lg overflow-hidden flex-shrink-0">
+                                <img src="src/assests/Top Product/Top_Prod (12).png"
+                                    alt="All Natural Italian-Style Chicken Meatballs"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h4
+                                    class="text-[14px] font-bold text-heading leading-tight mb-1 group-hover:text-primary">
+                                    All Natural Italian-Style Chicken Meatballs</h4>
+                                <div class="flex text-[#FDC040] text-[10px] mb-1" aria-hidden="true">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><span class="text-text-gray ml-1">(4.0)</span>
+                                </div>
+                                <span class="sr-only">Rating: 4 out of 5 stars</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-primary font-bold text-[16px]">$32.85</span>
+                                    <span class="text-text-gray line-through text-[12px]"
+                                        aria-label="Was $33.80">$33.8</span>
+                                </div>
+                            </div>
+                        </a></li>
+                </ul>
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="container mx-auto mb-10" aria-labelledby="newsletter-heading">
+            <div class="relative rounded-[30px] overflow-hidden min-h-[400px] flex items-center px-8 md:px-20 py-10"
+                style="background-image: url('src/assests/newsbg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+                <!-- Content Side -->
+                <div class="relative z-10 max-w-[500px]">
+                    <h2 id="newsletter-heading"
+                        class="text-[36px] md:text-[44px] font-bold text-heading leading-tight mb-4">
+                        Stay home &amp; get your daily needs from our shop
+                    </h2>
+                    <p class="text-text-gray text-lg mb-10">
+                        Start Your Daily Shopping with <span class="text-primary">Nest Mart</span>
+                    </p>
+
+                    <!-- Newsletter Form -->
+                    <form class="relative max-w-[450px]" aria-label="Subscribe to newsletter">
+                        <div class="flex items-center bg-white rounded-full shadow-sm">
+                            <div class="pl-6 text-text-gray" aria-hidden="true">
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </div>
+                            <label for="newsletter-email" class="sr-only">Your email address</label>
+                            <input type="email" id="newsletter-email" name="email" placeholder="Your email address"
+                                class="w-full px-4 py-3 outline-none text-sm text-heading" autocomplete="email">
+                            <button type="submit"
+                                class="bg-primary text-white px-8 py-3 rounded-full font-bold transition-all whitespace-nowrap">
+                                Subscribe
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Image Side -->
+                <div class="absolute right-0 bottom-0 w-1/2 h-full hidden lg:flex items-end justify-end pointer-events-none"
+                    aria-hidden="true">
+                    <img src="src/assests/banner-9.png.png" alt="" class="max-h-[110%] object-contain mr-10">
+                </div>
+
+                <div class="absolute top-0 right-0 p-10 opacity-10 hidden lg:block" aria-hidden="true">
+                    <i class="fa-solid fa-leaf text-9xl text-primary rotate-12"></i>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-white pt-5 mt-12" role="contentinfo">
+        <div
+            class="container mx-auto px-4 grid font-medium grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-8 pb-12">
+
+            <!-- Brand Info & Address -->
+            <div class="lg:col-span-1 min-w-[250px]">
+                <a href="/" aria-label="Nest Home">
+                    <img src="src/assests/logo.svg" alt="Nest Logo" class="w-40 mb-6">
+                </a>
+                <p class="text-[16px] text-heading mb-6">Awesome grocery store website template</p>
+                <address class="not-italic space-y-3 text-[14px] text-heading">
+                    <p class="flex items-start gap-2">
+                        <i class="fa fa-map-marker-alt text-primary mt-1" aria-hidden="true"></i>
+                        <span><strong>Address:</strong> 5171 W Campbell Ave undefined Kent, Utah 53127 United
+                            States</span>
+                    </p>
+                    <p class="flex items-center gap-2">
+                        <i class="fa fa-phone text-primary" aria-hidden="true"></i>
+                        <strong>Call Us:</strong> <a href="tel:+91540025124553" class="hover:text-primary">(+91) -
+                            540-025-124553</a>
+                    </p>
+                    <p class="flex items-center gap-2">
+                        <i class="fa-regular fa-paper-plane text-primary" aria-hidden="true"></i>
+                        <strong>Email:</strong> <a href="mailto:sale@Nest.com"
+                            class="hover:text-primary">sale@Nest.com</a>
+                    </p>
+                    <p class="flex items-center gap-2">
+                        <i class="fa-regular fa-clock text-primary" aria-hidden="true"></i>
+                        <span><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</span>
+                    </p>
+                </address>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav aria-label="Company links">
+                <h4 class="text-[20px] font-bold text-heading mb-6">Company</h4>
+                <ul class="text-[15px] text-heading space-y-3">
+                    <li><a href="#" class="inline-block hover:text-primary ">About
+                            Us</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Delivery
+                            Information</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Privacy
+                            Policy</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Terms
+                            &amp; Conditions</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Contact
+                            Us</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Support
+                            Center</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Account links">
+                <h4 class="text-[20px] font-bold text-heading mb-6">Account</h4>
+                <ul class="text-[15px] text-heading space-y-3">
+                    <li><a href="#" class="inline-block hover:text-primary ">Sign
+                            In</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">View
+                            Cart</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">My
+                            Wishlist</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Track
+                            My Order</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Help
+                            Ticket</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Shipping
+                            Details</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Corporate links">
+                <h4 class="text-[20px] font-bold text-heading mb-6">Corporate</h4>
+                <ul class="text-[15px] text-heading space-y-3">
+                    <li><a href="#" class="inline-block hover:text-primary ">Become
+                            a Vendor</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Affiliate
+                            Program</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Farm
+                            Business</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Farm
+                            Careers</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Our
+                            Suppliers</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Accessibility</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Popular categories">
+                <h4 class="text-[20px] font-bold text-heading mb-6">Popular</h4>
+                <ul class="text-[15px] text-heading space-y-3">
+                    <li><a href="#" class="inline-block hover:text-primary ">Milk
+                            &amp; Flavoured Milk</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Butter
+                            and Margarine</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Eggs
+                            Substitutes</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Marmalades</a>
+                    </li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Sour
+                            Cream and Dips</a></li>
+                    <li><a href="#" class="inline-block hover:text-primary ">Tea
+                            &amp; Kombucha</a></li>
+                </ul>
+            </nav>
+
+            <!-- Install App -->
+            <div>
+                <h4 class="text-[20px] font-bold text-heading mb-6">Install App</h4>
+                <p class="text-[15px] text-heading mb-4">From App Store or Google Play</p>
+                <div class="flex gap-2 mb-8">
+                    <a href="#" aria-label="Download Nest Mart on the App Store">
+                        <img src="https://nest-frontend-v6.netlify.app/assets/imgs/theme/app-store.jpg"
+                            alt="Download on the App Store" class="w-32">
+                    </a>
+                    <a href="#" aria-label="Get Nest Mart on Google Play">
+                        <img src="https://nest-frontend-v6.netlify.app/assets/imgs/theme/google-play.jpg"
+                            alt="Get it on Google Play" class="w-32">
+                    </a>
+                </div>
+                <p class="text-[15px] text-heading mb-2">Secured Payment Gateways</p>
+                <img src="https://nest-frontend-v6.netlify.app/assets/imgs/theme/payment-method.png"
+                    alt="Accepted payment methods: Visa, Mastercard, PayPal, and more" class="h-6">
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-[#BCE3C9] py-8">
+            <div class="container mx-auto px-4 flex flex-col lg:flex-row justify-between items-center gap-6">
+                <div class="text-[14px] text-text-gray">
+                    <p>© 2026, <span class="text-primary font-bold">Nest</span> - HTML eCommerce Template. All rights
+                        reserved.</p>
+                </div>
+
+                <!-- Support Hotlines -->
+                <div class="hidden lg:flex items-center gap-10">
+                    <div class="flex items-center gap-3">
+                        <i class="fa fa-phone text-2xl text-text-gray" aria-hidden="true"></i>
+                        <div>
+                            <a href="tel:19006666" class="text-primary font-bold text-xl leading-none hover:underline"
+                                aria-label="Call sales: 1900 - 6666">1900 - 6666</a>
+                            <p class="text-[12px] text-text-gray">Working 8:00 - 22:00</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa fa-phone text-2xl text-text-gray" aria-hidden="true"></i>
+                        <div>
+                            <a href="tel:19008888" class="text-primary font-bold text-xl leading-none hover:underline"
+                                aria-label="Call support: 1900 - 8888">1900 - 8888</a>
+                            <p class="text-[12px] text-text-gray">24/7 Support Center</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="flex flex-col items-center lg:items-end gap-2">
+                    <div class="flex items-center gap-2">
+                        <strong class="text-heading">Follow Us</strong>
+                        <div class="flex gap-1">
+                            <a href="#"
+                                class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#253D4E] transition-colors"
+                                aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"
+                                class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#253D4E] transition-colors"
+                                aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#"
+                                class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#253D4E] transition-colors"
+                                aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#"
+                                class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#253D4E] transition-colors"
+                                aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                            <a href="#"
+                                class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#253D4E] transition-colors"
+                                aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <p class="text-[13px] text-text-gray">Up to 15% discount on your first subscribe</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="mobile-user-panel" class="mobile-panel-wrap fixed inset-0 z-[2001]" role="dialog" aria-modal="true"
+        aria-label="User account menu" aria-hidden="true">
+
+        <!-- Backdrop -->
+        <div class="mobile-panel-backdrop" id="user-panel-backdrop" aria-hidden="true"></div>
+
+        <!-- Slide panel (from right) -->
+        <div id="mobile-user-panel-inner"
+            class="mobile-panel-slide absolute right-0 top-0 w-[300px] h-full bg-white shadow-2xl flex flex-col">
+
+            <!-- Panel header -->
+            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-[#f8fffe]">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                        <i class="fa-regular fa-user text-primary text-lg" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-heading text-[15px] leading-tight">Hello, Sign in</p>
+                        <p class="text-text-gray text-[12px]">Manage your account</p>
+                    </div>
+                </div>
+                <button id="close-user-panel"
+                    class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-heading hover:bg-primary hover:text-white transition-all flex-shrink-0"
+                    aria-label="Close user menu">
+                    <i class="fa fa-times text-sm" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <!-- Options list -->
+            <div class="flex-1 overflow-y-auto p-3 space-y-1">
+                <a href="#"
+                    class="flex items-center justify-between p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-arrows-rotate text-primary text-sm" aria-hidden="true"></i>
+                        </div>
+                        <span class="font-bold text-heading text-[15px] group-hover:text-primary">Compare</span>
+                    </div>
+                    <span
+                        class="bg-primary text-white text-[11px] rounded-full w-5 h-5 flex items-center justify-center font-bold flex-shrink-0"
+                        aria-label="3 items">3</span>
+                </a>
+                <a href="#"
+                    class="flex items-center justify-between p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                            <i class="fa-regular fa-heart text-primary text-sm" aria-hidden="true"></i>
+                        </div>
+                        <span class="font-bold text-heading text-[15px] group-hover:text-primary">Wishlist</span>
+                    </div>
+                    <span
+                        class="bg-primary text-white text-[11px] rounded-full w-5 h-5 flex items-center justify-center font-bold flex-shrink-0"
+                        aria-label="6 items">6</span>
+                </a>
+                <a href="#"
+                    class="flex items-center justify-between p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-cart-shopping text-primary text-sm" aria-hidden="true"></i>
+                        </div>
+                        <span class="font-bold text-heading text-[15px] group-hover:text-primary">My Cart</span>
+                    </div>
+                    <span
+                        class="bg-primary text-white text-[11px] rounded-full w-5 h-5 flex items-center justify-center font-bold flex-shrink-0"
+                        aria-label="2 items">2</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                        <i class="fa-regular fa-user text-primary text-sm" aria-hidden="true"></i>
+                    </div>
+                    <span class="font-bold text-heading text-[15px] group-hover:text-primary">My Account</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-box text-primary text-sm" aria-hidden="true"></i>
+                    </div>
+                    <span class="font-bold text-heading text-[15px] group-hover:text-primary">Order Tracking</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-[#f4f6fa] group transition-colors">
+                    <div class="w-9 h-9 rounded-full bg-[#def9ec] flex items-center justify-center flex-shrink-0">
+                        <i class="fa-regular fa-heart text-primary text-sm" aria-hidden="true"></i>
+                    </div>
+                    <span class="font-bold text-heading text-[15px] group-hover:text-primary">My Wishlist</span>
+                </a>
+            </div>
+
+            <!-- Footer CTAs -->
+            <div class="p-4 border-t border-gray-100 space-y-2">
+                <a href="#"
+                    class="flex items-center justify-center w-full bg-primary text-white font-bold py-3 rounded-xl transition-colors text-[15px]">
+                    Sign In
+                </a>
+                <a href="#"
+                    class="flex items-center justify-center w-full border-2 border-primary text-primary font-bold py-3 rounded-xl hover:bg-[#def9ec] transition-colors text-[15px]">
+                    Create Account
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="mobile-nav-panel" class="mobile-panel-wrap fixed inset-0 z-[2001]" role="dialog" aria-modal="true"
+        aria-label="Navigation menu" aria-hidden="true">
+
+        <!-- Backdrop -->
+        <div class="mobile-panel-backdrop" id="nav-panel-backdrop" aria-hidden="true"></div>
+
+        <!-- Slide panel (from right) -->
+        <div id="mobile-nav-panel-inner"
+            class="mobile-panel-slide absolute right-0 top-0 w-[300px] h-full bg-white shadow-2xl flex flex-col overflow-y-auto">
+
+            <!-- Panel header -->
+            <div class="flex items-center justify-between px-5 py-4 bg-primary flex-shrink-0">
+                <div class="flex items-center gap-3">
+                    <i class="fa fa-bars text-white text-lg" aria-hidden="true"></i>
+                    <span class="font-bold text-white text-[17px]">Main Menu</span>
+                </div>
+                <button id="close-nav-panel"
+                    class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all"
+                    aria-label="Close navigation menu">
+                    <i class="fa fa-times text-sm" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <!-- Search bar inside nav panel -->
+            <div class="p-4 border-b border-gray-100 flex-shrink-0">
+                <form action="#" role="search" aria-label="Product search"
+                    class="flex items-center border border-gray-200 rounded-lg overflow-hidden">
+                    <label for="mobile-nav-search" class="sr-only">Search for products</label>
+                    <input type="text" id="mobile-nav-search" name="q" placeholder="Search products..."
+                        class="flex-grow px-4 py-2.5 outline-none text-[14px] text-heading bg-white" autocomplete="off">
+                    <button type="submit" class="px-4 py-2.5 bg-primary text-white flex-shrink-0"
+                        aria-label="Submit search">
+                        <i class="fa fa-search text-sm" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Nav links -->
+            <nav class="flex-1 p-3" aria-label="Mobile primary navigation">
+                <ul class="space-y-0.5" role="list">
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <i class="fa-regular fa-fire-flame-curved text-primary w-5 text-center text-sm"
+                                aria-hidden="true"></i>
+                            Deals
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] font-bold text-primary bg-[#def9ec]"
+                            aria-current="page">
+                            <i class="fa-regular fa-house w-5 text-center text-sm" aria-hidden="true"></i>
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <i class="fa-solid fa-circle-info w-5 text-center text-sm text-text-gray"
+                                aria-hidden="true"></i>
+                            About
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center justify-between px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <span class="flex items-center gap-3">
+                                <i class="fa-solid fa-store w-5 text-center text-sm text-text-gray"
+                                    aria-hidden="true"></i>
+                                Shop
+                            </span>
+                            <i class="fa fa-angle-right text-xs text-text-gray" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center justify-between px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <span class="flex items-center gap-3">
+                                <i class="fa-solid fa-users w-5 text-center text-sm text-text-gray"
+                                    aria-hidden="true"></i>
+                                Vendors
+                            </span>
+                            <i class="fa fa-angle-right text-xs text-text-gray" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center justify-between px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <span class="flex items-center gap-3">
+                                <i class="fa-solid fa-table-cells w-5 text-center text-sm text-text-gray"
+                                    aria-hidden="true"></i>
+                                Mega Menu
+                            </span>
+                            <i class="fa fa-angle-right text-xs text-text-gray" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center justify-between px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <span class="flex items-center gap-3">
+                                <i class="fa-regular fa-newspaper w-5 text-center text-sm text-text-gray"
+                                    aria-hidden="true"></i>
+                                Blog
+                            </span>
+                            <i class="fa fa-angle-right text-xs text-text-gray" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center justify-between px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <span class="flex items-center gap-3">
+                                <i class="fa-regular fa-clone w-5 text-center text-sm text-text-gray"
+                                    aria-hidden="true"></i>
+                                Pages
+                            </span>
+                            <i class="fa fa-angle-right text-xs text-text-gray" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] font-bold text-heading hover:bg-[#def9ec] hover:text-primary transition-colors">
+                            <i class="fa-regular fa-envelope w-5 text-center text-sm text-text-gray"
+                                aria-hidden="true"></i>
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Support info at bottom -->
+            <div class="p-4 border-t border-gray-100 bg-[#f8fffe] flex-shrink-0">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-headset text-2xl text-heading" aria-hidden="true"></i>
+                    <div>
+                        <a href="tel:1900888"
+                            class="text-primary text-[18px] font-bold leading-none block hover:underline"
+                            aria-label="Call support: 1900 - 888">1900 - 888</a>
+                        <p class="text-text-gray text-[12px]">24/7 Support Center</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
