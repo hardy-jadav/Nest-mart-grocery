@@ -4,7 +4,7 @@ A fully responsive eCommerce homepage built using **HTML5**, **Tailwind CSS**, a
 
 ## 🚀 Live Demo
 
-🌐 Live Link: [https://your-vercel-domain.vercel.app](https://nest-mart-grocery-seven.vercel.app/)
+🌐 Live Link: [https://nest-mart-grocery-seven.vercel.app/](https://nest-mart-grocery-seven.vercel.app/)
 
 ---
 
